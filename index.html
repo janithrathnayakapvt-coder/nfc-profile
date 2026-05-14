@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janith Rathnayaka Profile</title>
+    <meta name="description" content="Premium NFC Digital Business Card">
+    <meta name="theme-color" content="#020617">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Sora:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=180&h=180&fit=crop&crop=face">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-container">
+            <div class="loading-ring">
+                <div class="loading-ring-inner"></div>
+            </div>
+            <div class="loading-text">Loading Experience</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Effects -->
+    <div class="bg-container">
+        <div class="bg-gradient"></div>
+        <div class="bg-wave wave-1"></div>
+        <div class="bg-wave wave-2"></div>
+        <div class="bg-wave wave-3"></div>
+        <div class="bg-noise"></div>
+        <div class="bg-particles" id="particles"></div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="main-container" id="mainContainer">
+        <!-- NFC Tap Animation Overlay -->
+        <div class="nfc-overlay" id="nfcOverlay">
+            <div class="nfc-animation">
+                <div class="nfc-ring nfc-ring-1"></div>
+                <div class="nfc-ring nfc-ring-2"></div>
+                <div class="nfc-ring nfc-ring-3"></div>
+                <div class="nfc-icon">
+                    <i class="fa-solid fa-wifi"></i>
+                </div>
+                <div class="nfc-text">Tap to Connect</div>
+            </div>
+        </div>
+
+        <!-- Profile Card -->
+        <div class="profile-card" id="profileCard">
+            <!-- Glowing Border Effect -->
+            <div class="card-glow"></div>
+            
+            <!-- Profile Image Section -->
+            <div class="profile-image-container">
+                <div class="profile-glow-ring"></div>
+                <div class="profile-image-wrapper">
+                    <img src="./Janith.jpg" alt="Profile" class="profile-image" id="profileImage">
+                </div>
+                <div class="status-badge">
+                    <div class="status-dot"></div>
+                    <span class="status-text">Available</span>
+                </div>
+            </div>
+
+            <!-- Name & Title -->
+            <div class="profile-info">
+                <h1 class="profile-name" id="profileName">Janith Rathnayaka</h1>
+                <p class="profile-role" id="profileRole">Digital Creator</p>
+                <div class="profile-location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Narammala</span>
+                </div>
+            </div>
+
+            
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <a href="#" class="glass-button primary" id="saveContactBtn">
+                    <div class="button-glow"></div>
+                    <span class="button-content">
+                        <i class="fa-solid fa-user-plus"></i>
+                        <span>Stay Connected</span>
+                    </span>
+                </a>
+                <a href="https://example.com" target="_blank" class="glass-button secondary" id="visitWebsiteBtn">
+                    <div class="button-glow"></div>
+                    <span class="button-content">
+                        <i class="fa-solid fa-globe"></i>
+                        <span>Visit Our Website</span>
+                    </span>
+                </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="social-section">
+                <div class="social-divider">
+                    <span class="divider-line"></span>
+                    <span class="divider-text">Connect With Me</span>
+                    <span class="divider-line"></span>
+                </div>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/janith.bandara.158664?mibextid=wwXIfr&mibextid=wwXIfr" target="_blank" class="social-icon" data-platform="facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <div class="social-tooltip">Facebook</div>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon" data-platform="instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                        <div class="social-tooltip">Instagram</div>
+                    </a>
+                    <a href="https://www.tiktok.com/@janithbandara30?_r=1&_t=ZS-96LzBa7wUoW" target="_blank" class="social-icon" data-platform="tiktok">
+                        <i class="fa-brands fa-tiktok"></i>
+                        <div class="social-tooltip">TikTok</div>
+                    </a>
+                    <a href="https://wa.me/+94705365151" target="_blank" class="social-icon" data-platform="whatsapp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <div class="social-tooltip">WhatsApp</div>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon" data-platform="linkedin"  >
+                        <i class="fa-brands fa-linkedin-in"></i>
+                        <div class="social-tooltip">LinkedIn</div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="contact-section">
+                <div class="contact-grid">
+                    <a href="mailto:janithwbandara@gmail.com" class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value" id="emailValue">janithwbandara@gmail.com</span>
+                        </div>
+                    </a>
+                    <a href="tel:+94710101921" class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">Phone</span>
+                            <span class="contact-value" id="phoneValue">+94 70 356 5151</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- About/Bio -->
+            <div class="bio-section">
+                <div class="bio-toggle" id="bioToggle">
+                    <span>About Me</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="bio-content" id="bioContent">
+                    <p class="bio-text" id="bioText">
+                    </p>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Business</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-brand">
+                    <span class="footer-logo">AM</span>
+                    <span class="footer-name">Janith Rathnayaka profile</span> 
+                </div>
+                <p class="footer-text">Premium Digital Identity</p>
+                <div class="footer-nfc">
+                    <i class="fa-solid fa-nfc-symbol"></i>
+                    <span>NFC Enabled</span>
+                </div>
+            </footer>
+        </div>
+    </main>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-icon">
+            <i class="fa-solid fa-check-circle"></i>
+        </div>
+        <div class="toast-message" id="toastMessage">Contact saved!</div>
+    </div>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
